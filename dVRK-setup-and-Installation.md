@@ -1,3 +1,3 @@
-## dVRK startup
+### dVRK startup
 
-## Simulator startup
+### Simulator startup
