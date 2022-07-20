@@ -1,3 +1,0 @@
-### dVRK startup
-
-### Simulator startup
