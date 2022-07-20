@@ -1,3 +1,9 @@
+This page will guide you through the initialization and setup of the **dVRK** in the [NearLab](https://nearlab.polimi.it/medical/) at Building 7 of *Politecnico di Milano*.
+
+The lab features 3 computers: **GRU**, **dVRK** and **Win**. Using the daVinci surgical robot requires full access to at least GRU and dVRK.
+
+***
+
 ## GRU Computer
 The GRU station is directly connected to the dVRK and must be the ROS master. 
 
@@ -36,4 +42,5 @@ When working on a Unity environment that shall read ROS topics from the dVRK sys
 
 ## Troubleshooting
 * IPs of the computers in the NearLab are static, hence they **should not** change by themselves. Check the correct IP of the machine of interest by running `ifconfig` (Linux) or `ipconfig` (Windows). IPs of a local ethernet connection always start with **192.168**
+* A very detailed documentation of the dVRK is provided at the [Wiki](https://github.com/jhu-dvrk/sawIntuitiveResearchKit/wiki) of the official repo from JHU
 
