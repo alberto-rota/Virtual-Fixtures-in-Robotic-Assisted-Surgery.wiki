@@ -12,6 +12,7 @@ Open a terminal with `ctrl+alt+T` and type:
 ```
 roscore
 ```
+**NOTE**: `roscore` should run **outside a conda virtual environment**. If you are in a conda environment (the terminal shows up as `(base) nearlab@gru: $`), type `conda deactivate` to exit it.
 ***
 ## dVRK Computer
 The dVRK station handles the teleoperation and hosts the GUI of the dVRK system. 
@@ -34,7 +35,7 @@ This is a bash script that sources the ROS overlay, closes the safety relays and
 * Run the command again
 ***
 
-## Win Computer
+## Your Computer
 When working on a Unity environment that shall read ROS topics from the dVRK system:
 * **RosSharp** must be a package imported into your project
 * Unity GameObjects subscribing to ROS topics must have a *RosConnector* component that links **to the IP address of the machine where the *rosbridge server* is running**. If, as this guide suggests, the *rosbridge server* has been launched on the dVRK station, use its IP **192.168.1.2**. In case the *rosbridge server* has been launched on the GRU machine, the IP that shall be used is **192.168.1.1**
